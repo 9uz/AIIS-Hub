@@ -238,7 +238,7 @@ window.MK.push({
                             judul: 'Implementasi Keamanan Aplikasi Web dengan Tools',
                             konsep: '',
                             materi: [
-                                ['Slide : Implementasi Keamanan', '/slides/10.Implementasi_Keamanan_Aplikasi_Web.pptx']
+                                ['Slide : Implementasi Keamanan', '/slides/10.Implementasi_Keamanan_Aplikasi_Web.pdf']
                             ],
                         },
                         {
@@ -259,7 +259,7 @@ window.MK.push({
                             judul: 'Kriteria Pemilihan Tools: \n',
                             konsep: '',
                             materi: [
-                                ['Slide : Kriteria Pemilihan Tools', '/slides/11.REST_API_dan_Kriteria_Pemilihan_Tools.pptx']
+                                ['Slide : Kriteria Pemilihan Tools', '/slides/11.REST_API_dan_Kriteria_Pemilihan_Tools.pdf']
                             ],
                         },
                         {
@@ -281,7 +281,7 @@ window.MK.push({
                             judul: 'Implementasi REST API dengan Laravel dan Tools API',
                             konsep: '',
                             materi: [
-                                    [ 'Slide : Implementasi REST API ', '/slides/12.Implementasi_REST_API_dengan_Laravel.pptx']
+                                    [ 'Slide : Implementasi REST API ', '/slides/12.Implementasi_REST_API_dengan_Laravel.pdf']
                             ],
                         },
                         {
@@ -303,7 +303,7 @@ window.MK.push({
                             judul: 'Implementasi Perangkat Lunak Web:  ',
                             konsep: '',
                             materi: [
-                                [ 'Slide : Implementasi Perangkat ', '/slides/13.Implementasi_Perangkat_Lunak_Web.pptx']
+                                [ 'Slide : Implementasi Perangkat ', '/slides/13.Implementasi_Perangkat_Lunak_Web.pdf']
                             ],
                         },
                         {
@@ -324,7 +324,7 @@ window.MK.push({
                             judul: 'Deployment dan Risiko Implementasi Aplikasi Web:   ',
                             konsep: '',
                             materi: [
-                                [ 'Slide : \'Deployment dan Risiko Implementasi ', '/slides/14.Deployment_dan_Risiko_Implementasi.pptx']
+                                [ 'Slide : \'Deployment dan Risiko Implementasi ', '/slides/14.Deployment_dan_Risiko_Implementasi.pdf']
 
                             ],
                         },
@@ -344,7 +344,7 @@ window.MK.push({
                             judul: 'Optimasi_dan_Integrasi_Solusi:  ',
                             konsep: 'Optimasi_dan_Integrasi_Solusi:  ',
                             materi: [
-                                [ 'Slide : Optimasi_dan_Integrasi_Solusi ', '/slides/15.Optimasi_dan_Integrasi_Solusi_Web.pptx']
+                                [ 'Slide : Optimasi_dan_Integrasi_Solusi ', '/slides/15.Optimasi_dan_Integrasi_Solusi_Web.pdf']
 
                             ],
                         },
@@ -355,20 +355,45 @@ window.MK.push({
                                 ['Modul: E-modul  15 ...','https://trplpnm.notion.site/emodul-ppbw2' ],
                                 ['Pengumpulan Lembar Kerja','https://forms.gle/v9BakekfZvUCcsY29']
                             ],
+                        },
+                        {
+                            judul: 'Presentasi dan Penilaian Proyek Akhir WEBSITE',
+                            konsep: [["Fungsionalitas CRUD bobot 15"],
+                                ["Arsitektur aplikasi bobot 10"],
+                                ["Basis data dan ORM bobot 10"],
+                                ["REST API dan format JSON bobot 10"],
+                                ["Validasi dan keamanan bobot 10"],
+                                ["Deployment dan akses publik bobot 15"],
+                                ["Repositori dan dokumentasi bobot 10"],
+                                ["Penyajian produk bobot 5"],
+                                ["Kesesuaian dengan SKPL dan DPPL bobot 15"]],
+                            materi: [
+                                ['1. SKPL dan DPPL ','' ],
+                                ['2. Repository GitHub ','' ],
+                                ['3. Dokumentasi Analisa Keamanan ','' ],
+                                ['4. Slide presentasi ','' ],
+                                ['5. Demo online ','' ],
+                                ['Form Pengumpulan','#' ],
+                            ],
+
                         }
                     ],},
-                { n: '16', minggu: 'Minggu 16', topik: 'Evaluasi Akhir Semester (UAS)', label: 'Minggu 1–15', bobot: '30%', catatan: 'Showcase Proyek Akhir: Presentasi Sistem Sesuai Tema Proyek Berkelanjutan PjBL[cite: 1]', jenis: 'ujian' },
+                { n: '16', minggu: 'Minggu 16', topik: 'Evaluasi Akhir Semester (UAS)', label: 'Minggu 1–15', bobot: '30%',
+                    catatan: 'Showcase Proyek Akhir: Presentasi Sistem Sesuai Tema Proyek Berkelanjutan PjBL', jenis: 'ujian' },
             ]
         },
     ],
 
     // ---------- Penilaian ----------
     penilaian: {
-        aturan: 'Penilaian berbasis luaran praktikum mingguan (URL repositori remote & log commit), unjuk kerja PjBL, serta stabilitas aplikasi web pada domain publik saat UAS[cite: 1].',
+        aturan: ['Penilaian berbasis luaran praktikum mingguan (URL repositori remote & log commit), unjuk kerja PjBL, ' +
+            'serta stabilitas aplikasi web pada domain publik saat UAS[cite: 1].'],
+
         komponen: [
             ['Unjuk Kerja & Lembar Kerja Mingguan', '60%', 'Penilaian praktikum berkala pada minggu 1–7 dan 9–15 (bobot 3%–5% per pertemuan)[cite: 1].'],
             ['Evaluasi Tengah Semester (UTS)', '10%', 'Evaluasi praktikum pengembangan aplikasi web terintegrasi database pada pertemuan 8[cite: 1].'],
             ['Evaluasi Akhir Semester (UAS)', '30%', 'Showcase produk proyek akhir yang dipresentasikan dan dapat diakses publik secara stabil[cite: 1].'],
+
         ],
     },
 
