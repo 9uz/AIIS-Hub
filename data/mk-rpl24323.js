@@ -373,7 +373,7 @@ window.MK.push({
                                 ['3. Dokumentasi Analisa Keamanan ','' ],
                                 ['4. Slide presentasi ','' ],
                                 ['5. Demo online ','' ],
-                                ['Form Pengumpulan','#' ],
+                                ['Form Pengumpulan','https://forms.gle/zrBPvu4SHc5RaRyP9' ],
                             ],
 
                         }
