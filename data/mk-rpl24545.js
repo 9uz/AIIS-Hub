@@ -487,7 +487,7 @@ jadwal: [
         },
       {
         n: '16', minggu: 'Minggu 16',
-        topik: 'Ujian Akhir Semester — Presentasi Proyek Akhir',
+        topik: 'Evalouasi Akhir Semester — Presentasi Proyek Akhir',
         label: 'Sub-CPMK 1–11',
         bobot: '15%',
         warna: '8A8A96',
